@@ -1,0 +1,20 @@
+1. create database company_db;
+
+use company_db;
+
+2. create table employees(
+    employee_id int,
+    employee_name varchar(100),
+    designation varchar(50),
+    department varchar(50),
+    salary double
+   );
+
+3. insert into employees
+   values(101,'Bhavana','Developer','IT',45000);
+
+4. select * from employees
+   where salary > 30000;
+
+5. delete from employees
+   where employee_id = 105;
